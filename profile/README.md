@@ -1,4 +1,4 @@
-## Produk pertama yang menginspirasi Swalayand
+## Produk pertama: Swalayand
 
 #### **Tl;dr semua pihak saling merasa gak enak.**
 
